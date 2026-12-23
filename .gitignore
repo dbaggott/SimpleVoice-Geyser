@@ -1,5 +1,8 @@
 build/
 .idea/
+*.iml
+*.ipr
+*.iws
 .vscode/
 .gradle/
 gradlew
